@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://b26rsvhcbnvxr"]
+
+[ext_resource type="Script" uid="uid://cp1dio01uffm" path="res://script/toast_window.gd" id="1_iulsw"]
+
+[node name="Window" type="Window" unique_id=375555558]
+transparent_bg = true
+oversampling_override = 1.0
+size = Vector2i(300, 60)
+borderless = true
+always_on_top = true
+transparent = true
+script = ExtResource("1_iulsw")
+
+[node name="Label" type="Label" parent="." unique_id=1691370382]
+offset_right = 120.0
+offset_bottom = 88.0
+text = "111"

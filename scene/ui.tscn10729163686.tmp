@@ -1,0 +1,229 @@
+[gd_scene format=3 uid="uid://dimcf58om2ah8"]
+
+[ext_resource type="Script" uid="uid://btubby6uut0h0" path="res://sence/ui.gd" id="1_3c2wh"]
+
+[node name="UI" type="CanvasLayer" unique_id=185271997]
+script = ExtResource("1_3c2wh")
+
+[node name="Control" type="Control" parent="." unique_id=852745077]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VB_1" type="VBoxContainer" parent="Control" unique_id=662767542]
+layout_mode = 0
+offset_left = 880.0
+offset_top = 112.0
+offset_right = 950.0
+offset_bottom = 194.0
+
+[node name="XiuCi_Label" type="Label" parent="Control/VB_1" unique_id=1587022807]
+unique_name_in_owner = true
+layout_mode = 2
+text = "循环次数"
+
+[node name="XiuCi_U_B" type="Button" parent="Control/VB_1" unique_id=273520505]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(70, 5)
+layout_mode = 2
+
+[node name="XiuCi_ShuRu" type="LineEdit" parent="Control/VB_1" unique_id=45881832]
+unique_name_in_owner = true
+layout_mode = 2
+text = "1"
+alignment = 1
+virtual_keyboard_type = 2
+
+[node name="XiuCi_D_B" type="Button" parent="Control/VB_1" unique_id=1052900208]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(70, 5)
+layout_mode = 2
+
+[node name="VB_2" type="VBoxContainer" parent="Control" unique_id=1519303299]
+layout_mode = 0
+offset_left = 960.0
+offset_top = 112.0
+offset_right = 1040.0
+offset_bottom = 194.0
+
+[node name="DaXiuCi_Label" type="Label" parent="Control/VB_2" unique_id=2056802989]
+unique_name_in_owner = true
+layout_mode = 2
+text = "大休息循环"
+
+[node name="DaXiuCi_U_B" type="Button" parent="Control/VB_2" unique_id=417265249]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(70, 5)
+layout_mode = 2
+
+[node name="DaXiuCi_ShuRu" type="LineEdit" parent="Control/VB_2" unique_id=837816752]
+unique_name_in_owner = true
+layout_mode = 2
+text = "4"
+alignment = 1
+
+[node name="DaXiuCi_D_B" type="Button" parent="Control/VB_2" unique_id=49514020]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(70, 5)
+layout_mode = 2
+
+[node name="HB_1" type="HBoxContainer" parent="Control" unique_id=242300045]
+layout_mode = 0
+offset_left = 853.0
+offset_top = 199.0
+offset_right = 1071.0
+offset_bottom = 222.0
+
+[node name="ZhuanZhu_Label" type="Label" parent="Control/HB_1" unique_id=748492381]
+unique_name_in_owner = true
+layout_mode = 2
+text = "专注时长"
+
+[node name="XiuXi_Label" type="Label" parent="Control/HB_1" unique_id=506364077]
+unique_name_in_owner = true
+layout_mode = 2
+text = "休息时长"
+
+[node name="DaXiuXi_Label" type="Label" parent="Control/HB_1" unique_id=475882060]
+unique_name_in_owner = true
+layout_mode = 2
+text = "大休息时长"
+
+[node name="VB_3" type="VBoxContainer" parent="Control" unique_id=1649706112]
+layout_mode = 0
+offset_left = 848.0
+offset_top = 223.0
+offset_right = 1066.0
+offset_bottom = 278.0
+
+[node name="HB_1_1" type="HBoxContainer" parent="Control/VB_3" unique_id=1435563031]
+layout_mode = 2
+alignment = 1
+
+[node name="ZhuanZhu_U_B" type="Button" parent="Control/VB_3/HB_1_1" unique_id=1839952]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(70, 5)
+layout_mode = 2
+
+[node name="XiuXi_U_B" type="Button" parent="Control/VB_3/HB_1_1" unique_id=1481468897]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(70, 5)
+layout_mode = 2
+
+[node name="DaXiuXi_U_B" type="Button" parent="Control/VB_3/HB_1_1" unique_id=978212036]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(70, 5)
+layout_mode = 2
+
+[node name="HB_1_2" type="HBoxContainer" parent="Control/VB_3" unique_id=1580634060]
+layout_mode = 2
+alignment = 1
+
+[node name="ZhuanZhu_ShuRu" type="LineEdit" parent="Control/VB_3/HB_1_2" unique_id=1917407745]
+unique_name_in_owner = true
+layout_mode = 2
+text = "25"
+alignment = 1
+
+[node name="XiuXi_ShuRu" type="LineEdit" parent="Control/VB_3/HB_1_2" unique_id=1792173878]
+unique_name_in_owner = true
+layout_mode = 2
+text = "5"
+alignment = 1
+
+[node name="DaXiuXi_ShuRu" type="LineEdit" parent="Control/VB_3/HB_1_2" unique_id=1891608174]
+unique_name_in_owner = true
+layout_mode = 2
+text = "20"
+alignment = 1
+
+[node name="HB_1_3" type="HBoxContainer" parent="Control/VB_3" unique_id=1501811353]
+layout_mode = 2
+alignment = 1
+
+[node name="ZhuanZhu_D_B" type="Button" parent="Control/VB_3/HB_1_3" unique_id=231838523]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(70, 5)
+layout_mode = 2
+
+[node name="XiuXi_D_B" type="Button" parent="Control/VB_3/HB_1_3" unique_id=1823596837]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(70, 5)
+layout_mode = 2
+
+[node name="DaXiuXi_D_B" type="Button" parent="Control/VB_3/HB_1_3" unique_id=1634872354]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(70, 5)
+layout_mode = 2
+
+[node name="Begin_B" type="Button" parent="Control" unique_id=1503653694]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 924.0
+offset_top = 288.0
+offset_right = 976.0
+offset_bottom = 319.0
+text = "开始
+"
+
+[node name="Stop_B" type="Button" parent="Control" unique_id=7867083]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 864.0
+offset_top = 288.0
+offset_right = 904.0
+offset_bottom = 319.0
+text = "暂停"
+
+[node name="End_B" type="Button" parent="Control" unique_id=993881310]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 995.0
+offset_top = 288.0
+offset_right = 1047.0
+offset_bottom = 319.0
+text = "结束"
+
+[node name="Goon_B" type="Button" parent="Control" unique_id=466210328]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 928.0
+offset_top = 376.0
+offset_right = 980.0
+offset_bottom = 407.0
+text = "继续
+
+"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Control" unique_id=183763678]
+layout_mode = 0
+offset_left = 923.0
+offset_top = 328.0
+offset_right = 986.0
+offset_bottom = 368.0
+
+[node name="Hour_Label" type="Label" parent="Control/HBoxContainer" unique_id=294803803]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Minute_Label" type="Label" parent="Control/HBoxContainer" unique_id=1873161702]
+unique_name_in_owner = true
+layout_mode = 2
+text = "00"
+
+[node name="Second_Label" type="Label" parent="Control/HBoxContainer" unique_id=994269687]
+unique_name_in_owner = true
+layout_mode = 2
+text = "：00"
+
+[node name="Money_Label" type="Label" parent="Control" unique_id=1657238462]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 104.0
+offset_top = 64.0
+offset_right = 168.0
+offset_bottom = 87.0
+text = "铜币："
+
+[connection signal="text_changed" from="Control/VB_1/XiuCi_ShuRu" to="." method="_on_xiu_ci_shu_ru_text_changed"]

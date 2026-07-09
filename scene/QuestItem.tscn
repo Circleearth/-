@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://dn18iqwd6mp2r"]
+
+[ext_resource type="Script" uid="uid://bg8lk58k6o4xi" path="res://script/quest_item.gd" id="1_1xsyx"]
+
+[node name="Control" type="Control" unique_id=154882061]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_1xsyx")
+
+[node name="Label" type="Label" parent="." unique_id=1978501553]
+layout_mode = 0
+offset_top = 8.0
+offset_right = 48.0
+offset_bottom = 31.0
+text = "任务名"
+
+[node name="Label2" type="Label" parent="." unique_id=260878510]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 8.0
+offset_right = 104.0
+offset_bottom = 31.0
+text = "星级"
+
+[node name="timelabel" type="Label" parent="." unique_id=558546313]
+layout_mode = 0
+offset_left = 112.0
+offset_top = 8.0
+offset_right = 152.0
+offset_bottom = 31.0
+text = "时间"
+
+[node name="Button1" type="Button" parent="." unique_id=163035743]
+layout_mode = 0
+offset_left = 176.0
+offset_top = 8.0
+offset_right = 232.0
+offset_bottom = 39.0
+text = "接取"
+
+[node name="Button2" type="Button" parent="." unique_id=852993043]
+layout_mode = 0
+offset_left = 248.0
+offset_top = 8.0
+offset_right = 304.0
+offset_bottom = 39.0
+text = "取消"
+
+[node name="Button3" type="Button" parent="." unique_id=782680824]
+layout_mode = 0
+offset_left = 208.0
+offset_top = 8.0
+offset_right = 264.0
+offset_bottom = 39.0
+text = "开始
+"

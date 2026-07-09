@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://crf7wg4r4rqv2"]
+
+[ext_resource type="Script" uid="uid://c8rb73eyg7755" path="res://scene/quest_board.gd" id="1_3rw00"]
+
+[node name="QuestBoard" type="Control" unique_id=1444297127]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_3rw00")
+
+[node name="VBox_AVAILABLE" type="VBoxContainer" parent="." unique_id=1153095150]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 128.0
+offset_top = 128.0
+offset_right = 240.0
+offset_bottom = 168.0
+theme_override_constants/separation = 30
+
+[node name="VBox_IN_PROGRESS" type="VBoxContainer" parent="." unique_id=541967236]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 376.0
+offset_top = 128.0
+offset_right = 496.0
+offset_bottom = 168.0
+theme_override_constants/separation = 30
+
+[node name="Close_QB" type="Button" parent="." unique_id=1708471874]
+layout_mode = 0
+offset_left = 792.0
+offset_top = 160.0
+offset_right = 832.0
+offset_bottom = 191.0
+text = "关闭
+"

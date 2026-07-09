@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://2gq2ye7p5pix"]
+
+[ext_resource type="Script" uid="uid://bdeuefrtyuvro" path="res://script/Create_Task.gd" id="1_v2ifl"]
+
+[node name="Create_Task" type="Control" unique_id=1268809091]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_v2ifl")
+
+[node name="CreateTask" type="Button" parent="." unique_id=2106305309]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 240.0
+offset_right = 208.0
+offset_bottom = 271.0
+text = "发布任务
+"
+
+[node name="TaskName_Label" type="Label" parent="." unique_id=1943047675]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 96.0
+offset_right = 104.0
+offset_bottom = 119.0
+text = "任务名："
+
+[node name="TaskName_LE" type="LineEdit" parent="." unique_id=1103078051]
+layout_mode = 0
+offset_left = 104.0
+offset_top = 96.0
+offset_right = 172.5
+offset_bottom = 127.0
+
+[node name="TaskObject_Label" type="Label" parent="." unique_id=1222620404]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 136.0
+offset_right = 104.0
+offset_bottom = 159.0
+text = "任务目的："
+
+[node name="TaskObject_LE" type="LineEdit" parent="." unique_id=251983069]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 136.0
+offset_right = 440.0
+offset_bottom = 168.0
+
+[node name="stars_Label" type="Label" parent="." unique_id=1481096702]
+layout_mode = 0
+offset_left = 248.0
+offset_top = 96.0
+offset_right = 296.0
+offset_bottom = 119.0
+text = "星级："
+
+[node name="star_spinbox" type="SpinBox" parent="." unique_id=673671447]
+layout_mode = 0
+offset_left = 296.0
+offset_top = 96.0
+offset_right = 382.5
+offset_bottom = 127.0
+
+[node name="task_spend_time_label" type="Label" parent="." unique_id=355743895]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 184.0
+offset_right = 88.0
+offset_bottom = 207.0
+text = "任务预计花费时间：                  分钟"
+
+[node name="task_spend_time_LE" type="LineEdit" parent="." unique_id=686890169]
+layout_mode = 0
+offset_left = 184.0
+offset_top = 184.0
+offset_right = 252.5
+offset_bottom = 215.0
+
+[node name="Close_CT" type="Button" parent="." unique_id=1830469126]
+layout_mode = 0
+offset_left = 296.0
+offset_top = 240.0
+offset_right = 336.0
+offset_bottom = 271.0
+text = "关闭
+"
+
+[node name="AcceptDialog" type="AcceptDialog" parent="." unique_id=666803775]
